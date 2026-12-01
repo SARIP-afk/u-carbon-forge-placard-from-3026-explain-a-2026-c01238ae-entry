@@ -8,6 +8,11 @@ The card: a year-3026 gallery label for a 2026 charging cable, explaining it
 straight-faced to readers who have never seen one. The wit is in the last
 words: the owner tolerated a cable that only worked at one precise angle for
 years, rather than replace a cable cheaper than lunch.
+
+Gate mirror (kit RULES.txt): entry.txt must be UTF-8 text of 1 to 280
+characters, not only white space — this card is 189. The "Charging Cable,
+2026." lead is the wall card's object label, the way a real gallery prints
+title and date above the copy; the sentence that follows does the explaining.
 """
 
 import os
